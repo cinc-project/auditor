@@ -25,6 +25,13 @@ This is the interim rule until the project publishes its governance model.
   may merge without review, including their own merge request. Say why on the
   merge request when you merge, and ask for a review afterwards.
 
+## Merge request pipelines
+
+A merge request pipeline builds and tests only Debian 13 x86_64. Play the
+manual jobs for CentOS 10, Ubuntu 26.04, macOS 26, macOS 27 and Windows when a
+change could affect them, the package job before its test or scan. Release and
+upstream pipelines still build every platform.
+
 ## License
 
 By contributing, you agree that your contributions will be licensed under the
