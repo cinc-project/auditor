@@ -1,5 +1,10 @@
 .test:
   stage: test
+  # Merge requests build and test only the platforms that override this.
+  rules:
+    - if: $CI_MERGE_REQUEST_ID
+      when: never
+    - when: on_success
   script:
     - cinc-auditor version
     - cinc-auditor detect
