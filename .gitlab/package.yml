@@ -2,7 +2,7 @@
   stage: package
   # Merge requests build and test only the platforms that override this.
   rules:
-    - if: $CI_MERGE_REQUEST_ID
+    - if: $CI_MERGE_REQUEST_ID || $MR_PIPELINE == "true"
       when: never
     - when: on_success
   tags:

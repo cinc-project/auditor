@@ -29,8 +29,9 @@ This is the interim rule until the project publishes its governance model.
 
 A merge request pipeline builds and tests only Debian 13 x86_64. Play the
 manual jobs for CentOS 10, Ubuntu 26.04, macOS 26, macOS 27 and Windows when a
-change could affect them, the package job before its test or scan. Release and
-upstream pipelines still build every platform.
+change could affect them, the package job before its test or scan. Builds that
+an MR in a Cinc patch repo triggers count as merge request pipelines. Release
+pipelines still build every platform.
 
 ## License
 
